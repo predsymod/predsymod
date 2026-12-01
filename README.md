@@ -1,6 +1,4 @@
-# Syed Mehmud
-
-I'm a health actuary specializing in predictive analytics and risk adjustment.
+I'm a health actuary specializing in predictive analytics and risk adjustment. Lately I've been working on how to use AI agents carefully on real actuarial and data work.
 
 ## Open source
 
@@ -12,4 +10,4 @@ I'm a health actuary specializing in predictive analytics and risk adjustment.
 - **[VerbaGPT](https://verbagpt.com)**: ask questions of your data in plain English.
 - **[MCP for X](https://mcpforx.com)**: keeps an AI agent to your process and records each run.
 
-[LinkedIn](https://www.linkedin.com/in/smehmud/)
+Ideas, corrections or want to collaborate? [Message me on LinkedIn](https://www.linkedin.com/in/smehmud/).
